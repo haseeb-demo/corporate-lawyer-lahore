@@ -1,0 +1,120 @@
+{
+  "longitude": 74.3433254,
+  "input_id": "cf1f7f3e-a24b-4623-aef3-68692bc90a8a",
+  "link": "https://www.google.com/maps/place/Corporate+Lawyer+Lahore/data=!4m7!3m6!1s0x3919052941c515b5:0xbda0cdf8f7a15308!8m2!3d31.5252551!4d74.3433254!16s%2Fg%2F11rj3hf1b3!19sChIJtRXFQSkFGTkRCFOh9_jNoL0?authuser=0&hl=en&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+  "cid": "13664147738632213256",
+  "title": "Corporate Lawyer Lahore",
+  "categories": [
+    "Attorney"
+  ],
+  "category": "Attorney",
+  "address": "street 32, Main Blvd Gulberg, Block F Canal Park, Lahore, Pakistan",
+  "open_hours": {
+    "Friday": [
+      "Open 24 hours"
+    ],
+    "Monday": [
+      "Open 24 hours"
+    ],
+    "Saturday": [
+      "Open 24 hours"
+    ],
+    "Sunday": [
+      "Open 24 hours"
+    ],
+    "Thursday": [
+      "Open 24 hours"
+    ],
+    "Tuesday": [
+      "Open 24 hours"
+    ],
+    "Wednesday": [
+      "Open 24 hours"
+    ]
+  },
+  "popular_times": {},
+  "web_site": "",
+  "phone": "+92 345 6772577",
+  "plus_code": "G8GV+48 Lahore, Pakistan",
+  "review_count": 1,
+  "review_rating": 5,
+  "reviews_per_rating": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 1
+  },
+  "latitude": 31.5252551,
+  "longtitude": 74.3433254,
+  "status": "",
+  "description": "",
+  "reviews_link": "",
+  "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLe12k-L_tultPLmTBazH_0D6FwjH-qfrLMI5ZqAkKS1VUz9eoOcmBgFu4o3kylp7gf74hBoHNiBdV40D4B8lbNH7y6Ldyymzr-qBfmFfT-1W6bYc09y2_INW01yinZ_dB528x0I=w408-h749-k-no",
+  "timezone": "Asia/Karachi",
+  "price_range": "",
+  "data_id": "0x3919052941c515b5:0xbda0cdf8f7a15308",
+  "street_view_url": "",
+  "place_id": "ChIJtRXFQSkFGTkRCFOh9_jNoL0",
+  "images": [],
+  "reservations": null,
+  "order_online": null,
+  "menu": {
+    "link": "",
+    "source": ""
+  },
+  "owner": {
+    "id": "105947615338213045905",
+    "name": "Corporate Lawyer Lahore (Owner)",
+    "link": "https://www.google.com/maps/contrib/105947615338213045905"
+  },
+  "complete_address": {
+    "borough": "Block F Canal Park",
+    "street": "street 32, Main Blvd Gulberg",
+    "city": "Lahore",
+    "postal_code": "",
+    "state": "",
+    "country": "PK"
+  },
+  "credit_cards_accepted": null,
+  "about": [
+    {
+      "id": "accessibility",
+      "name": "Accessibility",
+      "options": [
+        {
+          "name": "Wheelchair accessible parking lot",
+          "enabled": true
+        }
+      ]
+    }
+  ],
+  "user_reviews": [
+    {
+      "Name": "Haseeb asif",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocLUb8dxDtaLy5QpiH3c0dtqNB1eLT_Id9ZcrgoiuKnB3v5f_Q=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "Extremely professional in tax and arbitration matter. Highly mannered and would recommend for sure",
+      "Images": null,
+      "When": "4 years ago",
+      "review_id": "ChdDSUhNMG9nS0VJQ0FnSURXcWRqcmd3RRAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/110001447938779512974/reviews?hl=en-US",
+      "posted_at_unix_micros": 1648450015918508,
+      "updated_at_unix_micros": 1648450015918508,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Extremely professional in tax and arbitration matter. Highly mannered and would recommend for sure",
+      "text_translated": "",
+      "reply_text_original": "Thanks",
+      "reply_language": "en",
+      "reply_posted_at_unix_micros": 1648450042000000,
+      "reply_updated_at_unix_micros": 1648450042000000,
+      "published_at": "2022-03-28T06:46:55.918508Z"
+    }
+  ],
+  "user_reviews_extended": null,
+  "emails": null
+}
